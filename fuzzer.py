@@ -129,7 +129,7 @@ def main():
 
         # If we ever need a dynamic wordlist of sorts, we need to merge them to a csv and work off of that.
 
-        print("we good though")
+        print("Fuzzing complete!")
 
     except SystemExit as e:
         if e.code != 0:
