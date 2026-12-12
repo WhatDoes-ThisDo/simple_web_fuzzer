@@ -1,0 +1,12 @@
+{
+    "strings":[
+        {
+            "placeholder":"TARGET",
+            "replacement":"155.55.155.55:12345"
+        }
+    ],
+    "wordlist":{
+        "placeholder":"PORT",
+        "filename":"port_numbers.txt"
+    }
+}
