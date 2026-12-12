@@ -31,4 +31,4 @@ python3 fuzzer.py config_example.json curl_example.txt "failed"
 
 ## stdout with gzip compression
 
-All curl stdout staring with a gzip magic byte is decompressed automatically.
+All curl stdout staring with a gzip magic byte signature is decompressed automatically.
